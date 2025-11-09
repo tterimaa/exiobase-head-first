@@ -1,0 +1,7 @@
+region		FI	FI	SE	SE
+category		Household	Government	Household	Government
+region	sector			
+FI	Cereal grains nec	1	1	0	0
+FI	Dairy products	2	1	1	0
+SE	Cereal grains nec	0	0	1	1
+SE	Dairy products	1	1	3	3

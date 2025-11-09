@@ -1,0 +1,5 @@
+region	FI	FI	SE	SE
+sector	Cereal grains nec	Dairy products	Cereal grains nec	Dairy products
+stressor				
+CO2	10	4	5	0
+Land use	0	4	0	3

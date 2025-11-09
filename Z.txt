@@ -1,0 +1,7 @@
+region		FI	FI	SE	SE
+sector		Cereal grains nec	Dairy products	Cereal grains nec	Dairy products
+region	sector			
+FI	Cereal grains nec	5	3	2	0
+FI	Dairy products	0	2	0	2
+SE	Cereal grains nec	2	1	4	3
+SE	Dairy products	0	0	0	3
